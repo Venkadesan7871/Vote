@@ -1,0 +1,121 @@
+/* VoteResults.css */
+.vote-results-container {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 20px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  }
+  
+  .results-title {
+    text-align: center;
+    color: #333;
+    margin-bottom: 30px;
+  }
+  
+  .summary-card {
+    display: flex;
+    justify-content: space-between;
+    background: #f5f5f5;
+    padding: 15px;
+    border-radius: 8px;
+    margin-bottom: 30px;
+  }
+  
+  .summary-item {
+    text-align: center;
+  }
+  
+  .summary-label {
+    display: block;
+    font-size: 14px;
+    color: #666;
+    margin-bottom: 5px;
+  }
+  
+  .summary-value {
+    font-size: 18px;
+    font-weight: bold;
+    color: #333;
+  }
+  
+  .candidates-list {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+  }
+  
+  .candidate-card {
+    background: white;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    padding: 15px;
+    position: relative;
+  }
+  
+  .place-badge {
+    position: absolute;
+    top: -10px;
+    left: -10px;
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    font-weight: bold;
+    font-size: 18px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+  }
+  
+  .candidate-info {
+    margin-left: 40px;
+    margin-bottom: 10px;
+  }
+  
+  .candidate-name {
+    margin: 0;
+    color: #333;
+  }
+  
+  .candidate-party {
+    margin: 5px 0 0;
+    color: #666;
+    font-size: 14px;
+  }
+  
+  .vote-info {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 10px;
+  }
+  
+  .vote-count {
+    font-weight: bold;
+    font-size: 16px;
+  }
+  
+  .vote-percent {
+    color: #666;
+    font-size: 14px;
+    margin-left: 5px;
+  }
+  
+  .vote-difference {
+    color: #e53935;
+    font-size: 14px;
+    font-weight: 500;
+  }
+  
+  .vote-bar-container {
+    height: 8px;
+    background: #eee;
+    border-radius: 4px;
+    overflow: hidden;
+  }
+  
+  .vote-bar {
+    height: 100%;
+    transition: width 0.5s ease;
+  }
